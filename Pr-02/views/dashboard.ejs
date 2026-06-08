@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="bg-light">
+  <div class="container py-5">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark rounded-4 mb-4 px-4">
+      <a class="navbar-brand" href="/dashboard">Student Hub</a>
+      <div class="ms-auto">
+        <a class="btn btn-outline-light btn-sm me-2" href="/student/create">Add Student</a>
+        <a class="btn btn-outline-light btn-sm" href="/student/list">Student List</a>
+      </div>
+    </nav>
+
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h1 class="card-title">Welcome to Student Hub</h1>
+        <p class="card-text">Manage student records with a refreshed UI powered by Bootstrap. Add students, edit profiles, and review details in a responsive layout.</p>
+        <a class="btn btn-primary me-2" href="/student/create">Create New Student</a>
+        <a class="btn btn-link" href="/student/list">View Students</a>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h3 class="h5">Fresh Navigation</h3>
+            <p>Routes are organized for easy workflow and clearly labeled actions.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h3 class="h5">Fast CRUD</h3>
+            <p>Create, read, update, and delete students with intuitive controls.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h3 class="h5">Modern Style</h3>
+            <p>Bootstrap gives the UI a polished, mobile-friendly appearance quickly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
